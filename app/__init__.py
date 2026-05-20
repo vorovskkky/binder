@@ -1,0 +1,1 @@
+"""Text binder application package."""
